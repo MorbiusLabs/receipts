@@ -91,6 +91,7 @@ If you think we got something wrong, open an issue with a source. Corrections ar
 | 2026-12-02 | Jensen Huang's "$300,000 decoy Maybach" went viral. The car and the side door are on camera; a paid decoy is not | 7 (2 real (their words), 4 real (their reporting), 1 watch) | [checks/2026-12-02-huang-decoy-maybach.md](checks/2026-12-02-huang-decoy-maybach.md) |
 | 2026-12-03 | Eight tech giants and the NSA urged a fast move off old encryption. What was found is not public, and Bitcoin fell 5.9% | 9 (1 real, 3 real (their words), 2 real (their reporting), 1 false, 1 watch, 1 our read) | [checks/2026-12-03-post-quantum-joint-statement.md](checks/2026-12-03-post-quantum-joint-statement.md) |
 | 2026-12-03 | The Justice Department subpoenaed Nvidia in a China chip-smuggling probe. Nvidia is a witness, not the target | 7 (2 real, 1 real (their words), 3 real (their reporting), 1 false) | [checks/2026-12-03-nvidia-doj-subpoena.md](checks/2026-12-03-nvidia-doj-subpoena.md) |
+| 2026-12-03 | Warren told Huang under oath "you lied". Huang said chips are being smuggled, and denied that Nvidia knew | 7 (1 real, 3 real (their words), 1 real (their reporting), 1 false, 1 our read) | [checks/2026-12-03-warren-huang-hearing.md](checks/2026-12-03-warren-huang-hearing.md) |
 
 ## Verdicts
 
