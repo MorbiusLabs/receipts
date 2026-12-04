@@ -93,6 +93,7 @@ If you think we got something wrong, open an issue with a source. Corrections ar
 | 2026-12-03 | The Justice Department subpoenaed Nvidia in a China chip-smuggling probe. Nvidia is a witness, not the target | 7 (2 real, 1 real (their words), 3 real (their reporting), 1 false) | [checks/2026-12-03-nvidia-doj-subpoena.md](checks/2026-12-03-nvidia-doj-subpoena.md) |
 | 2026-12-03 | Warren told Huang under oath "you lied". Huang said chips are being smuggled, and denied that Nvidia knew | 7 (1 real, 3 real (their words), 1 real (their reporting), 1 false, 1 our read) | [checks/2026-12-03-warren-huang-hearing.md](checks/2026-12-03-warren-huang-hearing.md) |
 | 2026-12-04 | Bitcoin hit $50,100, its lowest since August 2024. Our "since Tuesday" was wrong: the 16.8% fall was from Wednesday's peak | 7 (3 real, 1 real (corrected), 1 real (their words), 1 false, 1 our read) | [checks/2026-12-04-bitcoin-50k-low.md](checks/2026-12-04-bitcoin-50k-low.md) |
+| 2026-12-04 | OpenAI's revenue pace stalled at about $50 billion, nearly 20% under its own target, the WSJ reports. It is flat, not falling | 10 (2 real, 4 real (their reporting), 2 real (their words), 1 false, 1 our read) | [checks/2026-12-04-openai-revenue-stall.md](checks/2026-12-04-openai-revenue-stall.md) |
 
 ## Verdicts
 
