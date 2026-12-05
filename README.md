@@ -95,6 +95,7 @@ If you think we got something wrong, open an issue with a source. Corrections ar
 | 2026-12-04 | Bitcoin hit $50,100, its lowest since August 2024. Our "since Tuesday" was wrong: the 16.8% fall was from Wednesday's peak | 7 (3 real, 1 real (corrected), 1 real (their words), 1 false, 1 our read) | [checks/2026-12-04-bitcoin-50k-low.md](checks/2026-12-04-bitcoin-50k-low.md) |
 | 2026-12-04 | OpenAI's revenue pace stalled at about $50 billion, nearly 20% under its own target, the WSJ reports. It is flat, not falling | 10 (2 real, 4 real (their reporting), 2 real (their words), 1 false, 1 our read) | [checks/2026-12-04-openai-revenue-stall.md](checks/2026-12-04-openai-revenue-stall.md) |
 | 2026-12-05 | Bitcoin hit $42,000, its lowest since February 2024. Saylor, $28.5 billion under water at that price, called the quantum panic marketing | 8 (4 real, 2 real (their words), 1 watch, 1 our read) | [checks/2026-12-05-bitcoin-42k-saylor.md](checks/2026-12-05-bitcoin-42k-saylor.md) |
+| 2026-12-05 | AI agents given $1,000 per business chose funerals in 2 of 15 cases, Andon Labs reports. Their own words, one small test | 8 (7 real (their words), 1 our read) | [checks/2026-12-05-ai-agents-funerals.md](checks/2026-12-05-ai-agents-funerals.md) |
 
 ## Verdicts
 
