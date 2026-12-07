@@ -98,6 +98,7 @@ If you think we got something wrong, open an issue with a source. Corrections ar
 | 2026-12-05 | AI agents given $1,000 per business chose funerals in 2 of 15 cases, Andon Labs reports. Their own words, one small test | 8 (7 real (their words), 1 our read) | [checks/2026-12-05-ai-agents-funerals.md](checks/2026-12-05-ai-agents-funerals.md) |
 | 2026-12-06 | The Ethereum Foundation told Tornado Cash users to withdraw: the curve it runs on, BN254, is now "insecure". Ethereum and ordinary wallets are not affected | 11 (1 real, 6 real (their words), 2 real (their reporting), 1 not claimed, 1 false) | [checks/2026-12-06-bn254-tornado-cash.md](checks/2026-12-06-bn254-tornado-cash.md) |
 | 2026-12-07 | $2 billion in bitcoin dormant for 7+ years has moved since Dec 3. Only 9.7% reached exchanges, and nothing shows why it moved | 11 (3 real, 3 real (their reporting), 1 real (their words), 2 corrected, 1 our read, 1 false) | [checks/2026-12-07-dormant-btc-wakes.md](checks/2026-12-07-dormant-btc-wakes.md) |
+| 2026-12-07 | Strategy bought 500 more bitcoin at $48,270 and is about $24 billion under water. Saylor says the crypto panic is a false alarm: "There is no fire" | 7 (4 real, 1 real (their words), 1 watch, 1 not claimed) | [checks/2026-12-07-saylor-no-fire.md](checks/2026-12-07-saylor-no-fire.md) |
 
 ## Verdicts
 
