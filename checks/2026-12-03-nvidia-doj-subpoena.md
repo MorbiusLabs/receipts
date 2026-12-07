@@ -16,6 +16,10 @@
 
 A Justice Department statement, a charge against any company in the probe, or a filing in which Nvidia describes the subpoenas.
 
+## Updates
+
+**Dec 6, 2026.** Attorney General Todd Blanche on ABC's This Week, per [ABC News](https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442): asked whether the Justice Department has evidence that a crime was committed by Huang or Nvidia, "the answer to that, as President Trump said, is absolutely not. We don't." ABC reports he said there are "multiple investigations going" into companies that might be violating export laws. Rows 2 and 6 stand.
+
 ## Corrections
 
 None so far. If you find an error, open an issue with the source.

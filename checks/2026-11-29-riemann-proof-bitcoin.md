@@ -17,6 +17,10 @@
 
 A human-readable proof, a journal publication, or any working method that recovers a private key from a public key.
 
+## Updates
+
+**Dec 6, 2026.** Row 7 moved closer to an event. The [Ethereum Foundation](https://blog.ethereum.org/2026/12/06/bn254-security-warning) said BN254 "should now be treated as insecure, including against classical, non-quantum attackers" and told Tornado Cash users to withdraw. It did not say who found the weakness or whether AI was involved. Our check: [BN254 and Tornado Cash](https://morbiuslabs.org/p/2026-12-06-bn254-tornado-cash/).
+
 ## Corrections
 
 None so far. If you find an error, open an issue with the source.

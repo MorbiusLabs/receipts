@@ -19,6 +19,10 @@
 
 An improved attack that works at real key sizes, a classical (non-quantum) version, or an outside review that finds errors in the papers.
 
+## Updates
+
+**Dec 6, 2026.** On Dec 5 Anthropic and OpenAI said their unreleased models had found weaknesses in some internet cryptography. Their [joint statement](https://www.anthropic.com/news/joint-statement-cryptography) says: "These weaknesses are also unrelated to Anthropic's recent papers on lattice cryptography." Rows 5 and 7 stand.
+
 ## Corrections
 
 None so far. If you find an error, open an issue with the source.

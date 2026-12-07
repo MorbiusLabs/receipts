@@ -16,6 +16,10 @@
 
 The official hearing transcript, a Justice Department or SEC action on Nvidia's disclosures, or a statement from Nvidia answering Warren.
 
+## Updates
+
+**Dec 6, 2026.** Attorney General Todd Blanche said the Justice Department has no evidence that Huang or Nvidia committed a crime: "absolutely not. We don't", per [ABC News](https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442). That is a Justice Department statement, not a finding on Warren's accusation about statements to investors, so row 6 stays OUR READ.
+
 ## Corrections
 
 None so far. If you find an error, open an issue with the source.

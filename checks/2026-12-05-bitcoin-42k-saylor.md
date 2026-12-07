@@ -21,6 +21,10 @@ The research and drafting were done with Claude, a model made by Anthropic, one 
 
 A new low below $42,000, a Strategy filing showing a sale, or a public description of what the AI companies disclosed to the NSA.
 
+## Updates
+
+**Dec 6, 2026.** Row 7 stays WATCH. On Dec 5 Anthropic and OpenAI [said](https://www.anthropic.com/news/joint-statement-cryptography) the weaknesses they found "aren't an immediate threat to the public". On Dec 6 the [Ethereum Foundation](https://blog.ethereum.org/2026/12/06/bn254-security-warning) declared BN254 insecure "including against classical, non-quantum attackers"; that curve is not used by Bitcoin wallets. Nothing public shows a break of Bitcoin's keys. Our check: [BN254 and Tornado Cash](https://morbiuslabs.org/p/2026-12-06-bn254-tornado-cash/).
+
 ## Corrections
 
 None so far. If you find an error, open an issue with the source.

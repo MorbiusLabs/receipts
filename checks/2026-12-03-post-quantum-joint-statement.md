@@ -18,6 +18,10 @@
 
 Details of what the companies were briefed on, an NSA document we can read directly, or a demonstrated attack on a widely used algorithm.
 
+## Updates
+
+**Dec 6, 2026.** Part of what this page was waiting for is now public. On Dec 5 Anthropic and OpenAI [said](https://www.anthropic.com/news/joint-statement-cryptography) their researchers "separately found weaknesses in some of the cryptography that protects the internet" while testing unreleased models, reported them to the US government, and that "The government referred to these discoveries in its December 2 announcement." They say the weaknesses "aren't an immediate threat to the public" and do not affect NIST's post-quantum standards. They are not publishing methods or which algorithms. On Dec 3 [Google](https://blog.google/security/keeping-https-connections-safe-in-chrome/) said Chrome intends to stop trusting certificate authority keys using ECDSA P-256 from March 15, 2027, and [Mozilla](https://blog.mozilla.org/en/mozilla/post-quantum-transition/) cited "a substantial advance in classical cryptanalysis of at least one widely deployed public-key cryptosystem." Nothing public shows a break of secp256k1, the curve Bitcoin uses, so row 8 stands.
+
 ## Corrections
 
 None so far. If you find an error, open an issue with the source.

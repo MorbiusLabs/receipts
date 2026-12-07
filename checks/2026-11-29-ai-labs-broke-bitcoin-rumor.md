@@ -18,6 +18,10 @@
 
 A paper or lab announcement describing a practical attack on ECDSA or RSA, a factored RSA challenge number, or a demonstrated forged Bitcoin signature.
 
+## Updates
+
+**Dec 6, 2026.** Row 5 moved closer to an event. On Dec 5 Anthropic and OpenAI [said](https://www.anthropic.com/news/joint-statement-cryptography) that while testing unreleased models their researchers "separately found weaknesses in some of the cryptography that protects the internet", that these "aren't an immediate threat to the public", and that they are not publishing methods. They named no algorithm. On Dec 6 the [Ethereum Foundation](https://blog.ethereum.org/2026/12/06/bn254-security-warning) said BN254, a curve used by Tornado Cash, "should now be treated as insecure" and that ordinary wallets are not affected. Neither is a break of secp256k1, the curve Bitcoin uses, so rows 3 and 9 stand. Our check: [BN254 and Tornado Cash](https://morbiuslabs.org/p/2026-12-06-bn254-tornado-cash/).
+
 ## Corrections
 
 None so far. If you find an error, open an issue with the source.
